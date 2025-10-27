@@ -3,11 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=qaimrazaa&label=Profile%20views&color=0e75b6&style=flat" alt="qaimrazaa" /> </p>
 
-- 🔭 I’m currently working on [E-Commerce App](https://github.com/QaimRazaa/e_commerce)
-
-- 👨‍💻 All of my projects are available at [https://github.com/QaimRazaa](https://github.com/QaimRazaa)
-
-- 💬 Ask me about **Mobile app development**
 
 - 📫 How to reach me **qaimr320@gmail.com**
 
